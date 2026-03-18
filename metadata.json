@@ -1,0 +1,5 @@
+{
+  "name": "股票紀錄工具",
+  "description": "記錄買賣股票時所花的成本以及當前的虧損，並包含資金來源管理與單元測試。",
+  "requestFramePermissions": []
+}
